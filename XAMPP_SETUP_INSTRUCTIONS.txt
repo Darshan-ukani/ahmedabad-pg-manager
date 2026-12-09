@@ -1,0 +1,117 @@
+=============================================================================
+AHMEDABAD PG MANAGER — COMPLETE XAMPP SETUP GUIDE & PROJECT RUNBOOK
+Academic / College Individual Project Specification
+Technologies: PHP 8.0+, MySQL 8.0+ / MariaDB, Apache 2.4, JavaScript, CSS3
+=============================================================================
+
+1. FOLDER EXTRACTION & SETUP IN XAMPP
+-----------------------------------------------------------------------------
+You can run this project in XAMPP with ZERO configuration issues:
+
+Option A (Recommended):
+   Extract all contents of this package directly into:
+   C:\xampp\htdocs\ahmedabad-pg-manager\
+
+Option B (Custom Subfolder, e.g., 'aa' or 'pg'):
+   Extract into:
+   C:\xampp\htdocs\aa\
+
+Your folder structure in htdocs will look like:
+   htdocs/ahmedabad-pg-manager/
+   ├── admin/                         (Admin Master Analytics & Quality Board)
+   ├── manager/                       (PG Caretaker & Bed Management Portal)
+   ├── tenant/                        (Student & Professional Resident Portal)
+   ├── config/
+   │   └── database.php               (PDO MySQL Connection Config)
+   ├── includes/
+   │   ├── auth.php                   (Session & Role Protection)
+   │   ├── functions.php              (Helpers, CSRF, Currency)
+   │   ├── header.php                 (Mobile Responsive Navbar & Heritage Logo)
+   │   ├── footer.php                 (Clean Responsive Footer)
+   │   └── icons.php                  (Vector SVG Icon System)
+   ├── database/
+   │   └── ahmedabad_pg_manager.sql   (Complete MySQL Relational Database Dump)
+   ├── documentation/
+   │   ├── README.md
+   │   ├── data-dictionary.md         (Formal Academic Project Report Tables)
+   │   ├── database-design.md
+   │   ├── system-workflow.md
+   │   └── user-roles.md
+   ├── assets/
+   │   ├── css/style.css              (Mobile Responsive Styling & Theme)
+   │   ├── js/main.js                 (Interactions, 360 Viewer, Filters)
+   │   └── images/                    (Logos, 360 Panoramas, Photos)
+   ├── index.php                      (Homepage with Ahmedabad Search)
+   ├── browse-pg.php                  (Listings, Area Filters, Rent Sliders)
+   ├── pg-details.php                 (360° Virtual Tours & Direct Bed Booking)
+   ├── login.php                      (Role-Based Login with 1-Click Fill)
+   ├── register.php                   (Student/Tenant Registration)
+   └── logout.php
+
+-----------------------------------------------------------------------------
+2. DATABASE INSTALLATION IN PHPMYADMIN
+-----------------------------------------------------------------------------
+1. Start Apache and MySQL from the XAMPP Control Panel.
+2. Open your web browser and go to:
+   http://localhost/phpmyadmin/
+3. Click "New" on the left sidebar to create a new database:
+   - Database name: ahmedabad_pg_db
+   - Collation: utf8mb4_unicode_ci
+4. Click "Import" in the top menu bar.
+5. Choose the SQL file located at:
+   database/ahmedabad_pg_manager.sql
+6. Click "Import" (or "Go") at the bottom of the page.
+   All 12 relational tables and comprehensive Ahmedabad seed data will be created!
+
+-----------------------------------------------------------------------------
+3. RUNNING THE APPLICATION IN YOUR BROWSER
+-----------------------------------------------------------------------------
+Open your web browser and navigate to:
+   http://localhost/ahmedabad-pg-manager/
+   (or http://localhost/aa/ if you named your folder 'aa')
+
+-----------------------------------------------------------------------------
+4. PRE-CONFIGURED AUTHORIZED USER LOGINS (TEST ACCOUNTS)
+-----------------------------------------------------------------------------
+All accounts are pre-seeded in the database with verified bcrypt passwords.
+You can also use the 1-click "Quick Login" buttons on the login page!
+
+A. Platform Administrator (Full system oversight, quality board, flags, users):
+   - Email:    admin@ahmedabadpg.com
+   - Password: admin123
+   - Portal:   http://localhost/ahmedabad-pg-manager/admin/dashboard.php
+
+B. PG Manager / Caretaker (Room management, bed inventory, booking approvals):
+   - Email:    rajesh@swastikpg.com   (Manages Swastik Premier & Heritage PG)
+   - Password: manager123
+   - Portal:   http://localhost/ahmedabad-pg-manager/manager/dashboard.php
+
+   Alternative Manager:
+   - Email:    priya@shreeji.com      (Manages Shreeji Girls & Prahlad Nagar Stays)
+   - Password: manager123
+
+C. Tenant / Student (Current stay, bed booking, rent payments, complaints):
+   - Email:    aarav@student.com      (LD College Engineering Student)
+   - Password: tenant123
+   - Portal:   http://localhost/ahmedabad-pg-manager/tenant/dashboard.php
+
+   Alternative Tenants:
+   - Email:    diya@pro.com           (CEPT Architecture Scholar) / tenant123
+   - Email:    rohan@techie.com       (GIFT City Software Engineer) / tenant123
+   - Email:    sneha@nirma.edu        (Nirma University Student) / tenant123
+
+-----------------------------------------------------------------------------
+5. KEY FEATURES & HIGHLIGHTS FOR EVALUATORS / VIVA
+-----------------------------------------------------------------------------
+1. 70% to 80% Server-Side PHP: Clean, structured MVC-style PHP 8 with PDO MySQL,
+   parameterized queries (zero SQL injection), CSRF token defense, and role validation.
+2. 360° Interactive Virtual Tour: Realistic panorama viewer for bedrooms and study desks.
+3. Bed-Level Granular Availability: Tracks individual Bed A, Bed B, Bed C status.
+4. Autonomous Manager Portal: Automatic bed creation when a room is added.
+5. Online Rent Payments & Stay Certificate: Simulated UPI QR code, NetBanking, and HRA receipts.
+6. Mobile Responsive: Adaptive layouts, touch targets >= 44px, mobile drawer.
+7. Quality Board & Reporting: Grievance reporting against misleading listings.
+
+=============================================================================
+Ready to Deploy on any standard Apache + MySQL + PHP 8.x environment (XAMPP/WAMP/LAMP/cPanel).
+=============================================================================
