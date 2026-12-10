@@ -90,7 +90,6 @@ The application uses a role-based architecture with three authenticated user rol
 - Payment and revenue reports.
 - Complaint monitoring.
 
----
 
 🖥️ Project Preview
 
