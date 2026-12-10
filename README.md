@@ -4,17 +4,6 @@ Find Your Perfect PG. Manage Your Property. Simplify Your Stay.
 
 A modern, web-based Paying Guest (PG) Management System designed to connect students, working professionals, and PG property managers across Ahmedabad, Gujarat.
 
-<p align="center">
-  <img src="assets/images/ahmedabad_pg_logo.png" alt="Ahmedabad PG Manager Logo" width="180">
-</p><p align="center">
-  <b>Discover • Book • Manage • Stay</b>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/PHP-8%2B-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-Frontend-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-</p>---
 
 📌 About The Project
 
