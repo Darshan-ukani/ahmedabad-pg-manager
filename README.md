@@ -94,22 +94,6 @@ The application uses a role-based architecture with three authenticated user rol
 
 🖥️ Project Preview
 
-🏠 Homepage
-
-<p align="center">
-  <img src="assets/images/hero-poster.jpg" alt="Ahmedabad PG Manager Homepage" width="100%">
-</p>🏢 PG Accommodation Gallery
-
-<p align="center">
-  <img src="assets/images/pg-bodakdev-cover.jpg" width="48%" alt="PG Accommodation">
-  <img src="assets/images/pg-bopal-cover.jpg" width="48%" alt="PG Accommodation">
-</p><p align="center">
-  <img src="assets/images/pg-iscon-cover.jpg" width="48%" alt="PG Accommodation">
-  <img src="assets/images/pg-vastrapur-cover.jpg" width="48%" alt="PG Accommodation">
-</p>Images shown above are included in the project assets.
-
----
-
 🛠️ Technology Stack
 
 Technology| Usage
